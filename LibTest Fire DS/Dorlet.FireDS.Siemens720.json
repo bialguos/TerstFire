@@ -1,0 +1,12 @@
+{
+  "AppSettings": {
+    "TAG_WATCHDOG" : "SYSTEM_DIAGNOSTIC_Watchdog",
+    "ITEM_SUFFIX" : "_AC",
+    "TIEMPOENTRECOMANDOS": "100",
+    "TIEMPOWATCHDOG": "30000",
+    "TIEMPOESPERAESPECIAL": "1000",
+    "ClientSettingsProvider.ServiceUri":"",
+    "ProgID":"SBT.MK8000.1",
+    "OPCClient":"2"
+  }
+}

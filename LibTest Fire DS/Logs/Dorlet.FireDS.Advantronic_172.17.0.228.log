@@ -1,0 +1,31 @@
+2025-10-08 10:57:44.110 +02:00 [VRB] IniciarMantenimiento Call
+2025-10-08 10:57:44.145 +02:00 [VRB] IniciarMantenimiento ... 
+2025-10-08 10:57:44.145 +02:00 [VRB] CargarFicheroXML.INIC 
+2025-10-08 10:57:45.031 +02:00 [VRB] CargarFicheroXML.FIN 
+2025-10-08 10:57:45.039 +02:00 [VRB] TipoCentral: cdAdvantronicMaster
+2025-10-08 10:57:45.044 +02:00 [VRB] StartThreadMantenimiento ModBusClient.Start
+2025-10-08 10:57:45.140 +02:00 [VRB] ModBusManagerConnectedChanged
+2025-10-08 10:57:45.927 +02:00 [VRB] ElementoCentralActivadoChanged Central: 2 / 2 / 3 Tipo: cdSensor
+2025-10-08 10:58:15.433 +02:00 [VRB] AnularElemento: 130/2/cdSensor/2
+2025-10-08 10:58:29.615 +02:00 [VRB] InicioFueraServicioChanged Central: 2 / 2 / 2 Tipo: cdSensor
+2025-10-08 10:58:29.615 +02:00 [VRB] ElementoCentralActivadoChanged Central: 2 / 2 / 3 Tipo: cdSensor
+2025-10-08 10:58:29.926 +02:00 [VRB] ElementoCentralActivadoChanged Central: 2 / 2 / 3 Tipo: cdSensor
+2025-10-08 10:58:32.461 +02:00 [VRB] Advant.Disconnect.Disconnecting ...
+2025-10-08 10:58:32.461 +02:00 [VRB] Advant.Disconnect StopAllPolling ...
+2025-10-08 10:58:32.631 +02:00 [VRB] ModBusManagerDisConnectedChanged
+2025-10-08 10:58:32.633 +02:00 [VRB] ModBusManagerDisConnectedChanged
+2025-10-08 10:58:32.635 +02:00 [VRB] Advant.Disconnect.Disconnected
+2025-10-08 10:58:42.276 +02:00 [VRB] IniciarMantenimiento Call
+2025-10-08 10:58:42.310 +02:00 [VRB] IniciarMantenimiento ... 
+2025-10-08 10:58:42.319 +02:00 [VRB] CargarFicheroXML.INIC 
+2025-10-08 10:58:43.204 +02:00 [VRB] CargarFicheroXML.FIN 
+2025-10-08 10:58:43.212 +02:00 [VRB] TipoCentral: cdAdvantronicMaster
+2025-10-08 10:58:43.219 +02:00 [VRB] StartThreadMantenimiento ModBusClient.Start
+2025-10-08 10:58:43.261 +02:00 [VRB] ModBusManagerConnectedChanged
+2025-10-08 10:58:44.060 +02:00 [VRB] ElementoCentralActivadoChanged Central: 2 / 2 / 3 Tipo: cdSensor
+2025-10-08 10:58:53.302 +02:00 [VRB] InicioFueraServicioChanged Central: 2 / 2 / 2 Tipo: cdSensor
+2025-10-08 11:01:16.610 +02:00 [VRB] Advant.Disconnect.Disconnecting ...
+2025-10-08 11:01:16.610 +02:00 [VRB] Advant.Disconnect StopAllPolling ...
+2025-10-08 11:01:16.779 +02:00 [VRB] ModBusManagerDisConnectedChanged
+2025-10-08 11:01:16.779 +02:00 [VRB] ModBusManagerDisConnectedChanged
+2025-10-08 11:01:16.779 +02:00 [VRB] Advant.Disconnect.Disconnected

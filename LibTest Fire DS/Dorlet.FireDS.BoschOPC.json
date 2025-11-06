@@ -1,0 +1,8 @@
+{
+  "AppSettings": {
+    "Emulado": "False",
+    "FolderPath": "C:\\Program Files (x86)\\DASSnet\\BoschOPC",
+    "File": "Bosch.txt",
+    "Interval": 2000
+  }
+}

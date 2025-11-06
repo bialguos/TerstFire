@@ -1,0 +1,16 @@
+{
+  "AppSettings": {
+    "CycleTime": 250,
+    "Debug": true,
+    "MaxElementsToRead": 100,
+    "NumberOfRetries": 3,
+    "ConnectTimeout": 500,
+    "TimeWaitAfterReset": 5000,
+    "TimerFullPolling": 2,
+    "SilenceSounders": 1,
+    "RearmControlPanel": 2,
+    "SilenceBuzzer": 0,
+    "SilenceManageDoubleState": false,
+    "PreAlarmsAsAlarms": true
+  }
+}

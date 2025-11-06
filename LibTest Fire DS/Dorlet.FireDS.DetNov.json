@@ -1,0 +1,7 @@
+{
+  "AppSettings": {
+    "DetnovDelay": 5000,
+    "MaxNumeroWordsALeer": 120,
+    "TiempoMaxPolling": 60
+  }
+}

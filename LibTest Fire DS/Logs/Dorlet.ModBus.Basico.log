@@ -1,0 +1,83 @@
+2025-10-08 10:57:45.044 +02:00 [VRB] StartThread ...
+2025-10-08 10:57:45.061 +02:00 [VRB] StartThread.CargaInicial Call
+2025-10-08 10:57:45.061 +02:00 [VRB] StartThread.PrepareElements.INICIO ...
+2025-10-08 10:57:45.061 +02:00 [VRB] PrepareElements. Function: ReadInputRegisters Starting: 0 Quantity: 2 PollingType: enPrimary NumCentral: 0 Elements: 10
+2025-10-08 10:57:45.061 +02:00 [VRB] PrepareElements. Function: ReadInputRegisters Starting: 513 Quantity: 100 PollingType: enNormal NumCentral: 2 Elements: 589
+2025-10-08 10:57:45.061 +02:00 [VRB] PrepareElements. Function: ReadInputRegisters Starting: 611 Quantity: 100 PollingType: enNormal NumCentral: 2 Elements: 585
+2025-10-08 10:57:45.061 +02:00 [VRB] PrepareElements. Function: ReadInputRegisters Starting: 709 Quantity: 45 PollingType: enNormal NumCentral: 130 Elements: 263
+2025-10-08 10:57:45.061 +02:00 [VRB] StartThread.PrepareElements.FIN
+2025-10-08 10:57:45.061 +02:00 [VRB] modbusClient.INIC
+2025-10-08 10:57:45.126 +02:00 [VRB] EventModBusConnected
+2025-10-08 10:57:45.144 +02:00 [VRB] modbusClient.FIN
+2025-10-08 10:57:45.927 +02:00 [VRB] ExecutePollingAlarms.Central: 2 Lazo: 2 Element: 3
+2025-10-08 10:57:45.927 +02:00 [VRB] ElementoCentralActivado: 2 / 2 / 3 Tipo:cdSensor Address: 515
+2025-10-08 10:57:46.159 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:57:49.985 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:57:51.199 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:57:52.410 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:58:15.461 +02:00 [VRB] AnularElemento --> Central: 2 Lazo: 2 Elemento: 2
+2025-10-08 10:58:17.677 +02:00 [VRB] AddPollingByChangeElement: 2 / 2 / 2 DelayTime: 8000
+2025-10-08 10:58:17.779 +02:00 [VRB] ActiveResetting ...
+2025-10-08 10:58:17.779 +02:00 [VRB] ElementoCentralDesactivado: 2 / 2 / 2 Tipo:cdSensor Address: 514
+2025-10-08 10:58:17.779 +02:00 [VRB] ElementoCentralDesactivado: 2 / 2 / 3 Tipo:cdSensor Address: 515
+2025-10-08 10:58:28.777 +02:00 [VRB] GetValuesSpecial.Sending: ReadInputRegisters --> 513 / 100 / 130
+2025-10-08 10:58:29.594 +02:00 [VRB] GetValuesSpecial.Sending OK
+2025-10-08 10:58:29.612 +02:00 [VRB] ControlarCambio.ActionStatus: 2 / 2 --> enDisable / enEnable
+2025-10-08 10:58:29.615 +02:00 [VRB] InicioFueraServicio: 2 / 2 / 2 Tipo:cdSensor Address: 514
+2025-10-08 10:58:29.615 +02:00 [VRB] ControlarCambio.ActionStatus: 2 / 3 --> enActivate / enEnable
+2025-10-08 10:58:29.615 +02:00 [VRB] ElementoCentralActivado: 2 / 2 / 3 Tipo:cdSensor Address: 515
+2025-10-08 10:58:29.926 +02:00 [VRB] ExecutePollingAlarms.Central: 2 Lazo: 2 Element: 3
+2025-10-08 10:58:29.926 +02:00 [VRB] ElementoCentralActivado: 2 / 2 / 3 Tipo:cdSensor Address: 515
+2025-10-08 10:58:30.195 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:58:31.415 +02:00 [VRB] ExecutePollingFaults.Central: 2 Lazo: 2
+2025-10-08 10:58:31.415 +02:00 [VRB] AddPollingByChangeElement: 2 / 2 / 1 DelayTime: 1000
+2025-10-08 10:58:31.415 +02:00 [VRB] AddPollingByChangeElement: 2 / 2 / 99 DelayTime: 1000
+2025-10-08 10:58:31.415 +02:00 [VRB] AddPollingByChangeElement: 2 / 2 / 197 DelayTime: 1000
+2025-10-08 10:58:31.415 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:58:32.495 +02:00 [VRB] ListCommandsThread.ERROR --> Se canceló una tarea.
+2025-10-08 10:58:32.609 +02:00 [VRB] EventModBusDisConnected.INIC
+2025-10-08 10:58:32.609 +02:00 [VRB] EventModBusDisConnected.moobusmanagerdisconnected.Sent
+2025-10-08 10:58:32.631 +02:00 [VRB] EventModBusDisConnected.END
+2025-10-08 10:58:32.631 +02:00 [VRB] EventModBusDisConnected.INIC
+2025-10-08 10:58:32.632 +02:00 [VRB] EventModBusDisConnected.moobusmanagerdisconnected.Sent
+2025-10-08 10:58:32.634 +02:00 [VRB] EventModBusDisConnected.END
+2025-10-08 10:58:32.726 +02:00 [VRB] EventModBusDisConnected.INIC
+2025-10-08 10:58:32.844 +02:00 [VRB] EventModBusDisConnected.END
+2025-10-08 10:58:32.844 +02:00 [VRB] GetValuesSpecial.ERROR: colección modificada; puede que no se ejecute la operación de enumeración.
+2025-10-08 10:58:43.220 +02:00 [VRB] StartThread ...
+2025-10-08 10:58:43.225 +02:00 [VRB] StartThread.CargaInicial Call
+2025-10-08 10:58:43.225 +02:00 [VRB] StartThread.PrepareElements.INICIO ...
+2025-10-08 10:58:43.227 +02:00 [VRB] PrepareElements. Function: ReadInputRegisters Starting: 0 Quantity: 2 PollingType: enPrimary NumCentral: 0 Elements: 10
+2025-10-08 10:58:43.227 +02:00 [VRB] PrepareElements. Function: ReadInputRegisters Starting: 513 Quantity: 100 PollingType: enNormal NumCentral: 2 Elements: 582
+2025-10-08 10:58:43.227 +02:00 [VRB] PrepareElements. Function: ReadInputRegisters Starting: 611 Quantity: 100 PollingType: enNormal NumCentral: 2 Elements: 588
+2025-10-08 10:58:43.228 +02:00 [VRB] PrepareElements. Function: ReadInputRegisters Starting: 709 Quantity: 45 PollingType: enNormal NumCentral: 130 Elements: 263
+2025-10-08 10:58:43.228 +02:00 [VRB] StartThread.PrepareElements.FIN
+2025-10-08 10:58:43.228 +02:00 [VRB] modbusClient.INIC
+2025-10-08 10:58:43.261 +02:00 [VRB] EventModBusConnected
+2025-10-08 10:58:43.273 +02:00 [VRB] modbusClient.FIN
+2025-10-08 10:58:44.056 +02:00 [VRB] ExecutePollingAlarms.Central: 2 Lazo: 2 Element: 3
+2025-10-08 10:58:44.061 +02:00 [VRB] ElementoCentralActivado: 2 / 2 / 3 Tipo:cdSensor Address: 515
+2025-10-08 10:58:44.327 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:58:48.127 +02:00 [VRB] ExecutePollingFaults.Central: 2 Lazo: 2
+2025-10-08 10:58:48.127 +02:00 [VRB] AddPollingByChangeElement: 2 / 2 / 1 DelayTime: 1000
+2025-10-08 10:58:48.127 +02:00 [VRB] AddPollingByChangeElement: 2 / 2 / 99 DelayTime: 1000
+2025-10-08 10:58:48.127 +02:00 [VRB] AddPollingByChangeElement: 2 / 2 / 197 DelayTime: 1000
+2025-10-08 10:58:48.127 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:58:49.411 +02:00 [VRB] GetValuesSpecial.Sending: ReadInputRegisters --> 611 / 100 / 130
+2025-10-08 10:58:50.252 +02:00 [VRB] GetValuesSpecial.Sending OK
+2025-10-08 10:58:50.366 +02:00 [VRB] GetValuesSpecial.Sending: ReadInputRegisters --> 709 / 45 / 130
+2025-10-08 10:58:51.178 +02:00 [VRB] GetValuesSpecial.Sending OK
+2025-10-08 10:58:51.678 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:58:52.477 +02:00 [VRB] GetValuesSpecial.Sending: ReadInputRegisters --> 513 / 100 / 130
+2025-10-08 10:58:53.291 +02:00 [VRB] GetValuesSpecial.Sending OK
+2025-10-08 10:58:53.299 +02:00 [VRB] ControlarCambio.ActionStatus: 2 / 2 --> enDisable / enEnable
+2025-10-08 10:58:53.303 +02:00 [VRB] InicioFueraServicio: 2 / 2 / 2 Tipo:cdSensor Address: 514
+2025-10-08 10:58:53.794 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 10:58:54.983 +02:00 [VRB] ExecutePollingFaults.FIN
+2025-10-08 11:01:16.668 +02:00 [VRB] ListCommandsThread.ERROR --> Se canceló una tarea.
+2025-10-08 11:01:16.778 +02:00 [VRB] EventModBusDisConnected.INIC
+2025-10-08 11:01:16.778 +02:00 [VRB] EventModBusDisConnected.moobusmanagerdisconnected.Sent
+2025-10-08 11:01:16.779 +02:00 [VRB] EventModBusDisConnected.END
+2025-10-08 11:01:16.779 +02:00 [VRB] EventModBusDisConnected.INIC
+2025-10-08 11:01:16.779 +02:00 [VRB] EventModBusDisConnected.moobusmanagerdisconnected.Sent
+2025-10-08 11:01:16.779 +02:00 [VRB] EventModBusDisConnected.END

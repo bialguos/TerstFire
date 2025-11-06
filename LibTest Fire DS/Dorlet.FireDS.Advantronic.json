@@ -1,0 +1,24 @@
+{
+  "AppSettings": {
+    "Debug": "true",
+    "AfterWriteDelayRead": 10000,
+    "CycleTime": 500,
+    "MaxElementsToRead": 120,
+    "NumberOfRetries": 3,
+    "ConnectTimeout": 2000,
+    "TimeWaitAfterReset": 5000,
+    "TimerFullPolling": 2,
+    "TimerSpecialInformation": 2,
+    "TimeWaitAfterReset": 10000,
+    "TotalAlarmsQueue": 100,
+    "TotalFaultsQueue": 500,
+    "PollingResetNoMaster": "false",
+    "DirIpsMaster": "172.17.0.228",
+    "NumbersMaster": "1",
+    "LastAlarm - 2 -": 2,
+    "LastAlarm - 1 -": 4,
+    "LastFault - 2 -": 5,
+    "LastFault - 1 -": 10
+  }
+}
+  

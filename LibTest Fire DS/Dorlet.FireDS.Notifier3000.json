@@ -1,0 +1,29 @@
+{
+  "AppSettings": {
+    "PosPanel": "002",
+    "LenPanel": "002",
+    "PosCodigoEvento": "004",
+    "LenCodigoEvento": "003",
+    "PosLazo": "014",
+    "LenLazo": "002",
+    "PosZona": "016",
+    "LenZona": "005",
+    "LenSubZona": "003",
+    "PosTipoElemento": "021",
+    "LenTipoElemento": "001",
+    "PosElemento": "022",
+    "LenElemento": "002",
+    "ProtocoloUDP": "0",
+    "PuertoLocalUDP": "13000",
+    "ModoSoloRecepcion": "0",
+    "TipoProtocolo": "edHalfDuplex",
+    "TiempoEntreComandos": "500",
+    "DireccionFichero": "D:\\Soft-Dorlet\\Componentes",
+    "KeepAliveHora": "1",
+    "Polling": "3000",
+    "Host": "0",
+    "Ordenador": "1",
+    "NumEquipo": "1",
+    "TIEMPOENTRECOMANDOS": "100"
+  }
+}

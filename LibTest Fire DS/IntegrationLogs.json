@@ -1,0 +1,58 @@
+{
+  "AppSettings": {
+    "rollingInterval": "Infinite",
+    "fileSizeLimitBytes": "10000000",
+    "rollOnFileSizeLimit": "true",
+    "retainedFileCountLimit": "2",
+    "shared": "true",
+    "flushToDiskInterval": "2",
+    "pathLog": "Logs\\"
+  },
+  "Others": {
+    "Dorlet.Trace.Test": {
+      "Level": "Information"
+    }
+  },
+  "Intrusion": {
+    "Dorlet.AlarmsDS.Risco": {
+      "Level": "Information"
+    },
+    "Dorlet.AlarmsDS.Siemens": {
+      "Level": "Information"
+    }
+  },
+  "Fire": {
+    "Dorlet.FireDS.Advantronic": {
+      "Level": "Verbose"
+    },
+    "Dorlet.FireDS.BoschOPC": {
+      "Level": "Verbose"
+    },
+    "Dorlet.FireDS.Common": {
+      "Level": "Fatal"
+    },
+    "Dorlet.FireDS.DetNov": {
+      "Level": "Verbose"
+    },
+    "Dorlet.FireDS.INIM": {
+      "Level": "Verbose"
+    },
+    "Dorlet.FireDS.KilsenIP": {
+      "Level": "Fatal"
+    },
+    "Dorlet.FireDS.Notifier3000": {
+      "Level": "Verbose"
+    },
+    "Dorlet.ModBus": {
+      "Level": "Information"
+    },
+    "Dorlet.ModBus.Basico": {
+      "Level": "Verbose"
+    }
+  },
+  "CCTV": {
+    "cdBosch": {
+      "Level": "Fatal"
+    }
+  }
+}
