@@ -125,6 +125,27 @@
       <RequiredTargetFramework>3.5</RequiredTargetFramework>
     </Reference>
     <Reference Include="System.Xml" />
+    <Reference Include="Dorlet.FireDS.Advantronic">
+      <HintPath>..\..\LibTest Fire DS\Dorlet.FireDS.Advantronic.dll</HintPath>
+    </Reference>
+    <Reference Include="Dorlet.FireDS.BoschOPC">
+      <HintPath>..\..\LibTest Fire DS\Dorlet.FireDS.BoschOPC.dll</HintPath>
+    </Reference>
+    <Reference Include="Dorlet.FireDS.DetNov">
+      <HintPath>..\..\LibTest Fire DS\Dorlet.FireDS.DetNov.dll</HintPath>
+    </Reference>
+    <Reference Include="Dorlet.FireDS.INIM">
+      <HintPath>..\..\LibTest Fire DS\Dorlet.FireDS.INIM.dll</HintPath>
+    </Reference>
+    <Reference Include="Dorlet.FireDS.KilsenIP">
+      <HintPath>..\..\LibTest Fire DS\Dorlet.FireDS.KilsenIP.dll</HintPath>
+    </Reference>
+    <Reference Include="Dorlet.FireDS.Notifier3000">
+      <HintPath>..\..\LibTest Fire DS\Dorlet.FireDS.Notifier3000.dll</HintPath>
+    </Reference>
+    <Reference Include="Dorlet.FireDS.Siemens720">
+      <HintPath>..\..\LibTest Fire DS\Dorlet.FireDS.Siemens720.dll</HintPath>
+    </Reference>
   </ItemGroup>
   <ItemGroup>
     <Import Include="Microsoft.VisualBasic" />
@@ -206,34 +227,6 @@
     <ProjectReference Include="..\..\Dorlet.FireDS.Common\Dorlet.FireDS.Common\Dorlet.FireDS.Common.vbproj">
       <Project>{91094b13-6ad3-02ad-1582-b83252beb639}</Project>
       <Name>Dorlet.FireDS.Common</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\Dorlet.FireDS.Advantronic\Dorlet.FireDS.Advantronic.csproj">
-      <Project>{f863c911-9068-4345-b208-1f337a3eb2ea}</Project>
-      <Name>Dorlet.FireDS.Advantronic</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\Dorlet.FireDS.BoschOPC\Dorlet.FireDS.BoschOPC.vbproj">
-      <Project>{d46d4fef-c294-4ae9-8727-d5f32338ab56}</Project>
-      <Name>Dorlet.FireDS.BoschOPC</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\Dorlet.FireDS.DetNov\Dorlet.FireDS.DetNov.vbproj">
-      <Project>{6b346bb4-2ed6-465e-ba51-403bb85b28b6}</Project>
-      <Name>Dorlet.FireDS.DetNov</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\Dorlet.FireDS.INIM\Dorlet.FireDS.INIM.csproj">
-      <Project>{4eedd3a3-212b-463a-9e30-1ee2d78e2770}</Project>
-      <Name>Dorlet.FireDS.INIM</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\Dorlet.FireDS.KilsenIP\Dorlet.FireDS.KilsenIP.vbproj">
-      <Project>{296134d8-46a4-438a-ac5f-ec27992c2260}</Project>
-      <Name>Dorlet.FireDS.KilsenIP</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\Dorlet.FireDS.Notifier3000\Dorlet.FireDS.Notifier3000.csproj">
-      <Project>{0bcba74d-fc3a-48ea-8d95-439e42fc5f8b}</Project>
-      <Name>Dorlet.FireDS.Notifier3000</Name>
-    </ProjectReference>
-    <ProjectReference Include="..\Dorlet.FireDS.Siemens720\Dorlet.FireDS.Siemens720.csproj">
-      <Project>{569af204-0adb-4965-bfe0-6d1dfe51a8ca}</Project>
-      <Name>Dorlet.FireDS.Siemens720</Name>
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
